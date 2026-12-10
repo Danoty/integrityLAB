@@ -1,17 +1,17 @@
 # Forensic Lab - Evidence Integrity Simulator
 
-A colorful, browser-based project for a Computer Security and Forensics presentation. It uses fictional sample text to demonstrate how SHA-256 can reveal that evidence contents changed.
+A colourful, browser-based project for a Computer Security and Forensics presentation. It uses fictional sample text to demonstrate how SHA-256 can reveal that evidence contents changed.
 
-## Public demo on GitHub Pages
+## GitHub Pages demo
 
 The static website runs without a server, sign-in, API key, or third-party library. Hashing and PDF report generation run in the browser. The built-in explanation is rule-based; it is not a live AI response.
 
 1. Create a GitHub repository.
-2. Upload `index.html`, `app.js`, `config.js`, and `.nojekyll` to the repository root.
+2. Upload `index.html`, `app.js`, `config.js`, `.nojekyll`, and `forensic-lab-quick-guide.pdf` to the repository root.
 3. Open **Settings > Pages** and choose the `main` branch and root folder.
-4. Open the GitHub Pages link shown in Settings.
+4. Open the GitHub Pages link shown in Settings. Use **Quick Guide PDF** in the header for the presentation handout.
 
-## Use the simulation
+## Practical demo
 
 1. Click **Run presentation demo**, or complete each step manually.
 2. Save the original fingerprint.
@@ -20,7 +20,7 @@ The static website runs without a server, sign-in, API key, or third-party libra
 5. Ask the Forensic Insight Assistant to explain the result.
 6. Click **Generate PDF report** to download the case summary.
 
-The PDF contains the case reference, generated time, integrity result, original and current SHA-256 values, sample text, explanation, and limitations. It is generated locally in the browser.
+The report includes the case details, integrity result, both SHA-256 values, sample evidence, explanation, system overview, practical demo steps, and limitations. It is generated locally in the browser.
 
 ## Optional live AI
 
@@ -46,7 +46,7 @@ To build a website that checks whether sample digital evidence has changed and p
 
 1. Generate a SHA-256 fingerprint for sample evidence.
 2. Detect changes by comparing the current fingerprint with the saved baseline.
-3. Produce a clear explanation and downloadable report of the comparison.
+3. Explain the comparison and its limits in an accessible report.
 
 ## Important limitation
 

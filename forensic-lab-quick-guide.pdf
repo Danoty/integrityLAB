@@ -1,0 +1,105 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R /F2 4 0 R >> >> /Contents 6 0 R >>
+endobj
+6 0 obj
+<< /Length 5287 >>
+stream
+0.03 0.1 0.17 rg 0 690 595 152 re f
+BT /F2 8 Tf 0.09 0.72 0.8 rg 1 0 0 1 42 810 Tm (DIGITAL FORENSICS / QUICK PRACTICAL GUIDE) Tj ET
+BT /F2 25 Tf 1 1 1 rg 1 0 0 1 42 780 Tm (Evidence Integrity Simulator) Tj ET
+BT /F1 10 Tf 0.77 0.85 0.9 rg 1 0 0 1 42 756 Tm (A short guide to checking whether sample evidence has changed.) Tj ET
+0.06 0.18 0.27 rg 42 713 210 25 re f
+BT /F2 8 Tf 0.57 0.81 0.16 rg 1 0 0 1 53 722 Tm (SAMPLE CASE  LAB-014 / SYSTEM LOG) Tj ET
+BT /F2 13 Tf 0.03 0.1 0.17 rg 1 0 0 1 42 670 Tm (How the system works) Tj ET
+BT /F1 9 Tf 0.36 0.44 0.51 rg 1 0 0 1 42 651 Tm (The website makes a SHA-256 fingerprint from the sample text and saves it as the original) Tj ET
+BT /F1 9 Tf 0.36 0.44 0.51 rg 1 0 0 1 42 638 Tm (baseline. After an edit, it makes a second fingerprint and compares the two. A hash is like a) Tj ET
+BT /F1 9 Tf 0.36 0.44 0.51 rg 1 0 0 1 42 625 Tm (digital fingerprint for the file contents.) Tj ET
+0.94 0.97 0.98 rg 42 543 160 75 re f
+0.84 0.89 0.92 RG 0.7 w 42 543 160 75 re S
+0.09 0.72 0.8 rg 42 543 4 75 re f
+BT /F2 8 Tf 0.03 0.1 0.17 rg 1 0 0 1 54 597 Tm (01  SAVE ORIGINAL) Tj ET
+BT /F2 8 Tf 0.12 0.19 0.25 rg 1 0 0 1 54 578 Tm (Create the first fingerprint.) Tj ET
+BT /F1 7.5 Tf 0.36 0.44 0.51 rg 1 0 0 1 54 557 Tm (This is the baseline.) Tj ET
+0.94 0.97 0.98 rg 216 543 160 75 re f
+0.84 0.89 0.92 RG 0.7 w 216 543 160 75 re S
+0.57 0.81 0.16 rg 216 543 4 75 re f
+BT /F2 8 Tf 0.03 0.1 0.17 rg 1 0 0 1 228 597 Tm (02  CHANGE SAMPLE) Tj ET
+BT /F2 8 Tf 0.12 0.19 0.25 rg 1 0 0 1 228 578 Tm (Edit the text or simulate a) Tj ET
+BT /F2 8 Tf 0.12 0.19 0.25 rg 1 0 0 1 228 567 Tm (change.) Tj ET
+BT /F1 7.5 Tf 0.36 0.44 0.51 rg 1 0 0 1 228 557 Tm (The sample contents now differ.) Tj ET
+0.94 0.97 0.98 rg 390 543 160 75 re f
+0.84 0.89 0.92 RG 0.7 w 390 543 160 75 re S
+0.47 0.32 0.71 rg 390 543 4 75 re f
+BT /F2 8 Tf 0.03 0.1 0.17 rg 1 0 0 1 402 597 Tm (03  VERIFY) Tj ET
+BT /F2 8 Tf 0.12 0.19 0.25 rg 1 0 0 1 402 578 Tm (Create a new fingerprint.) Tj ET
+BT /F1 7.5 Tf 0.36 0.44 0.51 rg 1 0 0 1 402 557 Tm (Compare it with the baseline.) Tj ET
+BT /F2 13 Tf 0.03 0.1 0.17 rg 1 0 0 1 42 518 Tm (Practical presentation demo) Tj ET
+0.09 0.72 0.8 rg 43 495 18 18 re f
+BT /F2 8 Tf 0.03 0.1 0.17 rg 1 0 0 1 49 501 Tm (1) Tj ET
+BT /F1 8.5 Tf 0.12 0.19 0.25 rg 1 0 0 1 70 501 Tm (Click Run presentation demo. It saves the original, alters the sample, and verifies) Tj ET
+BT /F1 8.5 Tf 0.12 0.19 0.25 rg 1 0 0 1 70 490 Tm (it.) Tj ET
+0.57 0.81 0.16 rg 43 456 18 18 re f
+BT /F2 8 Tf 0.03 0.1 0.17 rg 1 0 0 1 49 462 Tm (2) Tj ET
+BT /F1 8.5 Tf 0.12 0.19 0.25 rg 1 0 0 1 70 462 Tm (Point to the original and current SHA-256 values. They should be different.) Tj ET
+0.47 0.32 0.71 rg 43 417 18 18 re f
+BT /F2 8 Tf 0.03 0.1 0.17 rg 1 0 0 1 49 423 Tm (3) Tj ET
+BT /F1 8.5 Tf 0.12 0.19 0.25 rg 1 0 0 1 70 423 Tm (Show the result message: the sample contents changed after the baseline was saved.) Tj ET
+0.09 0.72 0.8 rg 43 378 18 18 re f
+BT /F2 8 Tf 0.03 0.1 0.17 rg 1 0 0 1 49 384 Tm (4) Tj ET
+BT /F1 8.5 Tf 0.12 0.19 0.25 rg 1 0 0 1 70 384 Tm (Click Explain this result, then Generate PDF report.) Tj ET
+0.91 0.97 0.94 rg 42 330 511 47 re f
+0.73 0.88 0.8 RG 0.7 w 42 330 511 47 re S
+BT /F2 9 Tf 0.03 0.1 0.17 rg 1 0 0 1 54 358 Tm (Show the matching result) Tj ET
+BT /F1 8 Tf 0.36 0.44 0.51 rg 1 0 0 1 54 342 Tm (Click Reset, save the original fingerprint, then verify without editing. Matching fingerprints mean) Tj ET
+BT /F1 8 Tf 0.36 0.44 0.51 rg 1 0 0 1 54 332 Tm (the sample matches its saved baseline.) Tj ET
+BT /F2 12 Tf 0.03 0.1 0.17 rg 1 0 0 1 42 307 Tm (What the result means) Tj ET
+0.92 0.97 0.94 rg 42 237 247 55 re f
+0.84 0.89 0.92 RG 0.7 w 42 237 247 55 re S
+BT /F2 9 Tf 0.1 0.47 0.31 rg 1 0 0 1 54 273 Tm (MATCH) Tj ET
+BT /F1 8.5 Tf 0.12 0.19 0.25 rg 1 0 0 1 54 255 Tm (The sample contents match the saved baseline.) Tj ET
+1 0.94 0.93 rg 302 237 251 55 re f
+0.84 0.89 0.92 RG 0.7 w 302 237 251 55 re S
+BT /F2 9 Tf 0.67 0.2 0.23 rg 1 0 0 1 314 273 Tm (DIFFERENT) Tj ET
+BT /F1 8.5 Tf 0.12 0.19 0.25 rg 1 0 0 1 314 255 Tm (The sample contents changed after the baseline was) Tj ET
+BT /F1 8.5 Tf 0.12 0.19 0.25 rg 1 0 0 1 314 244 Tm (saved.) Tj ET
+0.95 0.93 0.98 rg 42 162 511 56 re f
+0.47 0.32 0.71 rg 42 162 4 56 re f
+BT /F2 8 Tf 0.47 0.32 0.71 rg 1 0 0 1 55 198 Tm (SAY THIS DURING THE PRESENTATION) Tj ET
+BT /F2 9 Tf 0.03 0.1 0.17 rg 1 0 0 1 55 180 Tm (The system fingerprints a sample file, then compares the fingerprint after an edit to) Tj ET
+BT /F2 9 Tf 0.03 0.1 0.17 rg 1 0 0 1 55 168 Tm (show whether the contents changed.) Tj ET
+BT /F2 8.5 Tf 0.03 0.1 0.17 rg 1 0 0 1 42 140 Tm (Forensic limitation) Tj ET
+BT /F1 7.8 Tf 0.36 0.44 0.51 rg 1 0 0 1 42 125 Tm (A matching hash does not identify who created a file or prove that it was genuine when collected. This is a classroom) Tj ET
+BT /F1 7.8 Tf 0.36 0.44 0.51 rg 1 0 0 1 42 115 Tm (demo with fictional sample data.) Tj ET
+BT /F1 7.5 Tf 0.36 0.44 0.51 rg 1 0 0 1 42 90 Tm (AI note: The GitHub Pages demo uses a built-in explanation. Live AI needs a separately configured backend.) Tj ET
+0.84 0.89 0.92 RG 0.7 w 42 43 m 553 43 l S
+BT /F1 7 Tf 0.36 0.44 0.51 rg 1 0 0 1 42 29 Tm (FORENSIC LAB  |  TRAINING SIMULATION  |  SAMPLE DATA ONLY) Tj ET
+BT /F1 7 Tf 0.36 0.44 0.51 rg 1 0 0 1 489 29 Tm (PAGE 1) Tj ET
+endstream
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000185 00000 n 
+0000000260 00000 n 
+0000000396 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+5735
+%%EOF

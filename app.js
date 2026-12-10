@@ -140,6 +140,17 @@ function generatePdf() {
     '## FORENSIC INSIGHT',
     ...wrapPdf(latestInsight||localInsight()),
     '',
+    '## HOW THE SYSTEM WORKS',
+    ...wrapPdf('The browser creates a SHA-256 fingerprint from the sample text. It saves the first fingerprint as a baseline, creates another after an edit, and compares them. Matching fingerprints mean the contents match the saved baseline; different fingerprints mean the contents changed.'),
+    '',
+    '## SIMPLE PRACTICAL DEMO',
+    '1. Click Run presentation demo to see the full change-detection example.',
+    '2. Compare the original and current SHA-256 fingerprints.',
+    '3. Click Explain this result to read a plain-language explanation.',
+    '4. Click Generate PDF report to save this case summary.',
+    '',
+    'To show an unchanged result: reset the page, save the original fingerprint, then verify without editing the sample. The fingerprints should match.',
+    '',
     '## LIMITATION',
     ...wrapPdf('A matching hash supports that contents match the saved baseline. It does not prove who created the file or whether the original evidence was genuine. This report is generated from fictional training data.')
   ];
